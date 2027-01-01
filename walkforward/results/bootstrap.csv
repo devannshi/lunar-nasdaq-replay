@@ -1,0 +1,97 @@
+objective,unit,base,cost_points,block,mean,lower,upper
+Points,Points,Day long,0,5,-0.58179104,-11.45116418,10.11832463
+Points,Points,Day long,0,21,-0.58179104,-11.82104478,10.29511194
+Points,Points,Day long,0,42,-0.58179104,-11.23139179,9.94310821
+Points,Points,Day long,0,63,-0.58179104,-9.71587313,8.52702239
+Points,Points,Rolling single,0,5,2.61343284,-7.32737313,12.66960821
+Points,Points,Rolling single,0,21,2.61343284,-7.34016791,12.56300000
+Points,Points,Rolling single,0,42,2.61343284,-7.09600373,12.31986567
+Points,Points,Rolling single,0,63,2.61343284,-5.49430970,10.50241418
+Points,Points,Day long,1,5,-0.58179104,-11.45116418,10.11832463
+Points,Points,Day long,1,21,-0.58179104,-11.82104478,10.29511194
+Points,Points,Day long,1,42,-0.58179104,-11.23139179,9.94310821
+Points,Points,Day long,1,63,-0.58179104,-9.71587313,8.52702239
+Points,Points,Rolling single,1,5,2.61343284,-7.32737313,12.66960821
+Points,Points,Rolling single,1,21,2.61343284,-7.34016791,12.56300000
+Points,Points,Rolling single,1,42,2.61343284,-7.09600373,12.31986567
+Points,Points,Rolling single,1,63,2.61343284,-5.49430970,10.50241418
+Points,Points,Day long,2,5,-0.58179104,-11.45116418,10.11832463
+Points,Points,Day long,2,21,-0.58179104,-11.82104478,10.29511194
+Points,Points,Day long,2,42,-0.58179104,-11.23139179,9.94310821
+Points,Points,Day long,2,63,-0.58179104,-9.71587313,8.52702239
+Points,Points,Rolling single,2,5,2.61343284,-7.32737313,12.66960821
+Points,Points,Rolling single,2,21,2.61343284,-7.34016791,12.56300000
+Points,Points,Rolling single,2,42,2.61343284,-7.09600373,12.31986567
+Points,Points,Rolling single,2,63,2.61343284,-5.49430970,10.50241418
+Points,Entry bps,Day long,0,5,-2.52381033,-9.04067384,3.78580735
+Points,Entry bps,Day long,0,21,-2.52381033,-9.26264122,3.83321446
+Points,Entry bps,Day long,0,42,-2.52381033,-8.92107652,3.58746025
+Points,Entry bps,Day long,0,63,-2.52381033,-8.50818335,3.05488612
+Points,Entry bps,Rolling single,0,5,0.24344137,-5.55505093,6.04045710
+Points,Entry bps,Rolling single,0,21,0.24344137,-5.68216407,5.82494757
+Points,Entry bps,Rolling single,0,42,0.24344137,-5.67324429,5.72607280
+Points,Entry bps,Rolling single,0,63,0.24344137,-5.24942235,5.15041630
+Points,Entry bps,Day long,1,5,-2.52373721,-9.04067304,3.78590266
+Points,Entry bps,Day long,1,21,-2.52373721,-9.26252716,3.83334652
+Points,Entry bps,Day long,1,42,-2.52373721,-8.92089747,3.58752695
+Points,Entry bps,Day long,1,63,-2.52373721,-8.50816749,3.05501330
+Points,Entry bps,Rolling single,1,5,0.24334354,-5.55513347,6.04030575
+Points,Entry bps,Rolling single,1,21,0.24334354,-5.68202944,5.82485192
+Points,Entry bps,Rolling single,1,42,0.24334354,-5.67331866,5.72588609
+Points,Entry bps,Rolling single,1,63,0.24334354,-5.24952708,5.15022859
+Points,Entry bps,Day long,2,5,-2.52366409,-9.04067225,3.78599796
+Points,Entry bps,Day long,2,21,-2.52366409,-9.26241310,3.83347858
+Points,Entry bps,Day long,2,42,-2.52366409,-8.92071841,3.58759364
+Points,Entry bps,Day long,2,63,-2.52366409,-8.50815164,3.05514048
+Points,Entry bps,Rolling single,2,5,0.24324571,-5.55521602,6.04015441
+Points,Entry bps,Rolling single,2,21,0.24324571,-5.68204689,5.82475626
+Points,Entry bps,Rolling single,2,42,0.24324571,-5.67339304,5.72569939
+Points,Entry bps,Rolling single,2,63,0.24324571,-5.24963180,5.15004089
+Entry bps,Points,Day long,0,5,-1.71761194,-11.96628731,8.45070149
+Entry bps,Points,Day long,0,21,-1.71761194,-12.32392164,8.38704104
+Entry bps,Points,Day long,0,42,-1.71761194,-11.49415299,7.75048507
+Entry bps,Points,Day long,0,63,-1.71761194,-10.15432090,6.71181716
+Entry bps,Points,Rolling single,0,5,1.11388060,-8.80912313,10.83296269
+Entry bps,Points,Rolling single,0,21,1.11388060,-9.31974254,10.92550000
+Entry bps,Points,Rolling single,0,42,1.11388060,-8.58920522,10.50304478
+Entry bps,Points,Rolling single,0,63,1.11388060,-7.53466418,9.27782090
+Entry bps,Points,Day long,1,5,-1.71761194,-11.96628731,8.45070149
+Entry bps,Points,Day long,1,21,-1.71761194,-12.32392164,8.38704104
+Entry bps,Points,Day long,1,42,-1.71761194,-11.49415299,7.75048507
+Entry bps,Points,Day long,1,63,-1.71761194,-10.15432090,6.71181716
+Entry bps,Points,Rolling single,1,5,1.11388060,-8.80912313,10.83296269
+Entry bps,Points,Rolling single,1,21,1.11388060,-9.31974254,10.92550000
+Entry bps,Points,Rolling single,1,42,1.11388060,-8.58920522,10.50304478
+Entry bps,Points,Rolling single,1,63,1.11388060,-7.53466418,9.27782090
+Entry bps,Points,Day long,2,5,-1.71761194,-11.96628731,8.45070149
+Entry bps,Points,Day long,2,21,-1.71761194,-12.32392164,8.38704104
+Entry bps,Points,Day long,2,42,-1.71761194,-11.49415299,7.75048507
+Entry bps,Points,Day long,2,63,-1.71761194,-10.15432090,6.71181716
+Entry bps,Points,Rolling single,2,5,1.11388060,-8.80912313,10.83296269
+Entry bps,Points,Rolling single,2,21,1.11388060,-9.31974254,10.92550000
+Entry bps,Points,Rolling single,2,42,1.11388060,-8.58920522,10.50304478
+Entry bps,Points,Rolling single,2,63,1.11388060,-7.53466418,9.27782090
+Entry bps,Entry bps,Day long,0,5,-3.03240345,-9.14932772,2.89992870
+Entry bps,Entry bps,Day long,0,21,-3.03240345,-9.43572445,2.99000848
+Entry bps,Entry bps,Day long,0,42,-3.03240345,-9.12770979,2.88951372
+Entry bps,Entry bps,Day long,0,63,-3.03240345,-8.88213445,2.42146336
+Entry bps,Entry bps,Rolling single,0,5,-0.87655086,-6.65526564,4.69082818
+Entry bps,Entry bps,Rolling single,0,21,-0.87655086,-7.19372392,4.88699022
+Entry bps,Entry bps,Rolling single,0,42,-0.87655086,-6.93877563,4.92092400
+Entry bps,Entry bps,Rolling single,0,63,-0.87655086,-6.80250784,4.41609856
+Entry bps,Entry bps,Day long,1,5,-3.03231500,-9.14917472,2.90005356
+Entry bps,Entry bps,Day long,1,21,-3.03231500,-9.43564715,2.99003355
+Entry bps,Entry bps,Day long,1,42,-3.03231500,-9.12765658,2.88957799
+Entry bps,Entry bps,Day long,1,63,-3.03231500,-8.88207040,2.42148916
+Entry bps,Entry bps,Rolling single,1,5,-0.87646241,-6.65513952,4.69091366
+Entry bps,Entry bps,Rolling single,1,21,-0.87646241,-7.19361619,4.88713561
+Entry bps,Entry bps,Rolling single,1,42,-0.87646241,-6.93873339,4.92095595
+Entry bps,Entry bps,Rolling single,1,63,-0.87646241,-6.80247339,4.41617497
+Entry bps,Entry bps,Day long,2,5,-3.03222655,-9.14902140,2.90017842
+Entry bps,Entry bps,Day long,2,21,-3.03222655,-9.43556985,2.99017619
+Entry bps,Entry bps,Day long,2,42,-3.03222655,-9.12760336,2.88964227
+Entry bps,Entry bps,Day long,2,63,-3.03222655,-8.88200636,2.42151497
+Entry bps,Entry bps,Rolling single,2,5,-0.87637396,-6.65501340,4.69099914
+Entry bps,Entry bps,Rolling single,2,21,-0.87637396,-7.19350624,4.88728099
+Entry bps,Entry bps,Rolling single,2,42,-0.87637396,-6.93869114,4.92098791
+Entry bps,Entry bps,Rolling single,2,63,-0.87637396,-6.80243894,4.41625138
